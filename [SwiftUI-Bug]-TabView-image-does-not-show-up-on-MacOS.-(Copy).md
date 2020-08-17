@@ -1,5 +1,0 @@
-Apparently, there's a [bug](https://developer.apple.com/forums/thread/127372) with TabView images not showing up at all on MacOS. God knows when the bug will be fixed.
-
-One possible workaround is [here](https://github.com/sindresorhus/Preferences). However, I need to consider whether images are truly necessary, for in the Settings Window, they don't add any value besides in terms of aesthetics. Would it be worth the hassle and storage space to download and build a whole new helper repository just for this? In addition, it should be noted that the `toolbarItemIcon` is of data-type `NSImage` rather than `String`; hence, we might be required to amend the source code ourselves.
-
-_Originally posted as a comment [here](https://github.com/liweiyap/text-popover-macOS/commit/4bf665b8afc9dd4966def72b90d39518bb83d98e#comments)._
