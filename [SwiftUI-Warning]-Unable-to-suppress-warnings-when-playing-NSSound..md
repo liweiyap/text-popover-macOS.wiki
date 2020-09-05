@@ -5,4 +5,4 @@ I am able to play NSSound variables, but I get the following warning, which I do
 2020-09-05 17:07:31.332888+0100 text-popover-macOS[50256:900046]  HALC_ShellDriverPlugIn::Open: Can't get a pointer to the Open routine
 ```
 
-Other people have also encountered the bug [here](https://stackoverflow.com/questions/57147194/how-to-suppress-warnings-generated-by-accessing-avaudioengines-inputnode-on).
+Other people have also encountered this [here](https://stackoverflow.com/questions/57147194/how-to-suppress-warnings-generated-by-accessing-avaudioengines-inputnode-on).
