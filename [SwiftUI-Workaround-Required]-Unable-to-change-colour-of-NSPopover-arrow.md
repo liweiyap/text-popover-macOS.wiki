@@ -11,4 +11,4 @@ I've tried the following methods:
            alignment: .bottom)
 })
 ```
-2. [Cocoa-centric](https://stackoverflow.com/questions/58864703/problem-combining-a-draggable-nsview-with-swiftui-components): wrapping `NSView` in `NSViewRepresentable`
+2. [Cocoa-centric](https://stackoverflow.com/questions/58864703/problem-combining-a-draggable-nsview-with-swiftui-components): wrapping `NSView` in `NSViewRepresentable` to interface with SwiftUI
