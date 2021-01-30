@@ -7,3 +7,4 @@ Solution:
 Alternative:
 
 Try [CocoaPods](https://stackoverflow.com/questions/20354045/xcode-versioning-build-settings-on-frameworks) rather than Carthage.
+* [Disadvantages of CocoaPods](https://www.raywenderlich.com/7649117-carthage-tutorial-getting-started)
