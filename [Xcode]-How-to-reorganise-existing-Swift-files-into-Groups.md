@@ -1,0 +1,1 @@
+On the left side of Xcode, right-click a selection of files and then select 'New Group from Selection'. For me, linking was done automatically.
